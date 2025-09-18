@@ -1,0 +1,14 @@
+.main1{
+ font-size: xx-large;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+ background: rgb(0, 162, 255);
+}
+.link2{
+text-align: right;
+}
+#text1{
+    text-decoration: wavy;
+    border-style: solid;
+    padding:10px;
+    
+}

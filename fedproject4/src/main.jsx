@@ -1,0 +1,12 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import Page1 from '../../fedproject3/src/Page1.jsx'
+
+
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <Page1 />
+  </StrictMode>,
+)
